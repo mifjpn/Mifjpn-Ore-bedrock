@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Ore-UI Theme & 128x Glowing Ores PBR (Bedrock)",
+    "description": "Colorful Dark-Slate OreUI Buttons/Panels/Typography + 23 Faceted 128x Emissive & Metallic Ore Blocks PBR for Bedrock 26.0+",
+    "uuid": "15fae19c-bc01-58c6-8561-0d15f5e01a71",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "692bc23d-53ca-5950-95ef-d5d26e869e00",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
