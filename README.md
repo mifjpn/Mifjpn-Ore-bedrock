@@ -8,8 +8,6 @@
 
 Procedural **Server-Form-Safe Colorful Dark-Slate Ore-UI Theme & 23 Faceted 128x128 Emissive/Metallic Ore Block PBR Sets (`Mifjpn-Ore-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者 UI アセットを使用せず、**カスタムサーバーフォーム（Geyser / CommandPanels 等）や Pocket Edition タッチ操作と競合しない `ui/_global_variables.json` カラーパレット＆ 9スライス立体ベベル UI パーツ** と、**通常石・深層岩・ネザー鉱石18種＋原石ブロック3種＋古代の残骸の 128x128 多面結晶・金属反射・微発光 PBR** を `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
